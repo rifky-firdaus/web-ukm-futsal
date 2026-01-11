@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri - UKM Futsal Bani Saleh</title>
+
+  <!-- Font & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+</head>
+<body>
+
+<!-- Navbar (Copy sama persis index biar konsisten) -->
+<header class="navbar">
+  <div class="logo">
+      <img src="assets/img/logo.png" alt="Logo UKM Futsal"> UKM Futsal
+  </div>
+  <nav>
+      <a href="index.html">Beranda</a>
+      <a href="kegiatan.html" class="active">Kegiatan</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="tentang.html">Tentang Kami</a>
+      <a href="kontak.html">Kontak</a>
+      <a class="cta" href="gabung.html">Gabung UKM</a>
+  </nav>
+</header>
+
+<section class="page-title reveal">
+  <h1>Galeri Kegiatan UKM</h1>
+  <p>Dokumentasi momen kebersamaan dan semangat sportivitas UKM Futsal Bani Saleh.</p>
+</section>
+
+  <!-- GALERI GRID -->
+  <section class="container" style="padding:30px 0">
+    <div class="gallery">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 1" class="lightbox-trigger">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 2" class="lightbox-trigger">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 3" class="lightbox-trigger">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 4" class="lightbox-trigger">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 5" class="lightbox-trigger">
+      <img src="assets/img/galeri/logo.png" alt="Galeri 6" class="lightbox-trigger">
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox-modal">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <div class="footer-row">
+      <div class="muted">© 2025 UKM Futsal Bani Saleh</div>
+      <div class="muted">Dibangun oleh Tim IT UKM</div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // ===== Lightbox Script Minimalis =====
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const closeBtn = document.querySelector('.lightbox-close');
+    const galleryImages = document.querySelectorAll('.lightbox-trigger');
+
+    galleryImages.forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxModal.style.display = 'flex';
+        lightboxImg.src = img.src;
+      });
+    });
+
+    closeBtn.addEventListener('click', () => {
+      lightboxModal.style.display = 'none';
+    });
+
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target !== lightboxImg) {
+        lightboxModal.style.display = 'none';
+      }
+    });
+  </script>
+ <div class="watermark-brand">Powered by UKM Futsal Bani Saleh IT Team</div>
+
+</body>
+</html>

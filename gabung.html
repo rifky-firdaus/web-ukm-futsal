@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabung UKM Futsal - UKM Futsal Bani Saleh</title>
+
+  <!-- Google Font & CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* TRANSISI HALAMAN GABUNG */
+    .join-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 15px;
+      animation: fadeIn 0.8s ease;
+    }
+
+    .join-logo {
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      margin-bottom: 10px;
+      opacity: 0.8;
+    }
+
+    .loading-ring {
+      width: 35px;
+      height: 35px;
+      border: 3px solid #007BFF;
+      border-top: 3px solid transparent;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: auto;
+      margin-top: 10px;
+    }
+
+    .join-text {
+      font-size: 18px;
+      color: var(--dark);
+      margin-top: 5px;
+    }
+
+    .muted-small {
+      font-size: 12px;
+      color: #666;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+
+  <script>
+    // Redirect Otomatis ke Google Form setelah 3 detik
+    setTimeout(function() {
+      window.location.href = "https://forms.gle/FzWXQS1Fm6sJYV7F6";
+    }, 3000);
+  </script>
+</head>
+<body>
+
+  <!-- NAVBAR (Sama seperti index) -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <img src="assets/img/logo.png" alt="Logo" onerror="this.style.display='none'">
+        <div>
+          <h1>UKM Futsal Bani Saleh</h1>
+          <div style="font-size:12px;color:var(--muted)">Unit Kegiatan Mahasiswa</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html#beranda">Beranda</a>
+        <a href="kegiatan.html">Kegiatan</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+        <a class="cta" href="gabung.html">Gabung UKM</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HALAMAN LOADING -->
+  <div class="join-container">
+    <img src="assets/img/logo.png" class="join-logo" alt="Logo UKM">
+    <div class="loading-ring"></div>
+    <div class="join-text"><strong>Mengarahkan ke Formulir Pendaftaran...</strong></div>
+    <div class="muted-small">Mohon tunggu sebentar</div>
+    <div class="watermark-brand">Powered by UKM Futsal Bani Saleh IT Team</div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <div class="footer-row">
+      <div class="muted">© 2025 UKM Futsal Bani Saleh</div>
+      <div class="muted">Dibangun oleh Tim IT UKM</div>
+    </div>
+  </footer>
+
+</body>
+</html>
